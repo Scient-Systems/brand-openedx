@@ -6059,6 +6059,86 @@ div[role=heading].h2 + .list-unstyled.m-0.mt-4.pt-2 li .small.mb-2 {
   box-shadow: 0 0 0 1px rgba(190, 205, 240, 0.28), 0 30px 70px -30px rgba(159, 139, 255, 0.55) !important;
   border-radius: 16px !important;
 }
+.sqa-enroll {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 380px;
+}
+.sqa-enroll-chip {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px 4px 10px;
+  border: 1px solid var(--pgn-color-sqa-card-border);
+  border-radius: 999px;
+  background: var(--pgn-color-sqa-surface-inset);
+  color: var(--pgn-color-text-base);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.sqa-enroll-chip svg {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  color: var(--pgn-color-sqa-ring-fill);
+}
+.sqa-enroll-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  border: 1px solid var(--pgn-color-sqa-card-border);
+  border-radius: 12px;
+  background: var(--pgn-color-sqa-surface-inset);
+}
+.sqa-enroll-notice p {
+  margin: 0;
+}
+.sqa-enroll-notice-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--pgn-color-sqa-ring-fill) 18%, transparent);
+  color: var(--pgn-color-sqa-ring-fill);
+}
+.sqa-enroll-notice-icon svg {
+  width: 17px;
+  height: 17px;
+}
+.sqa-enroll-notice-title {
+  color: var(--pgn-color-text-base);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.sqa-enroll-notice .sqa-enroll-notice-text {
+  margin-top: 2px;
+  color: var(--pgn-color-text-primary);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+.sqa-enroll-notice-error .sqa-enroll-notice-icon {
+  background: color-mix(in srgb, var(--pgn-color-danger-base) 14%, transparent);
+  color: var(--pgn-color-danger-base);
+}
+.sqa-enroll-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.sqa-enroll-actions:empty {
+  display: none;
+}
+.sqa-enroll-actions .btn {
+  width: 100%;
+}
 @keyframes sqa-rosette-turn {
   to {
     transform: rotate(360deg);

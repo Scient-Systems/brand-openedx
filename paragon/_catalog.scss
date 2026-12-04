@@ -532,3 +532,106 @@
         aspect-ratio: 16 / 9;
     }
 }
+
+// ---------------------------------------------------------------------------
+// Course about page: the enroll card (tutor-indigo SqaCourseAboutEnroll.jsx).
+// A chip says what the course needs; a blocked learner gets a notice (icon,
+// title, one sentence) instead of red text; buttons stack full width with a gap.
+// Paragon here is Bootstrap 4, so there are no gap-* utilities: the old
+// "d-flex gap-2" row had no gap at all, which is why Buy and Plans touched.
+// Colors are --pgn-color-* tokens that already flip with the theme, so there is
+// no dark block to keep in step.
+// ---------------------------------------------------------------------------
+
+.sqa-enroll {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    max-width: 380px;
+}
+
+.sqa-enroll-chip {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 12px 4px 10px;
+    border: 1px solid var(--pgn-color-sqa-card-border);
+    border-radius: 999px;
+    background: var(--pgn-color-sqa-surface-inset);
+    color: var(--pgn-color-text-base);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    line-height: 1.4;
+
+    svg {
+        flex: none;
+        width: 14px;
+        height: 14px;
+        color: var(--pgn-color-sqa-ring-fill);
+    }
+}
+
+.sqa-enroll-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px 16px;
+    border: 1px solid var(--pgn-color-sqa-card-border);
+    border-radius: 12px;
+    background: var(--pgn-color-sqa-surface-inset);
+
+    p {
+        margin: 0;
+    }
+}
+
+.sqa-enroll-notice-icon {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: color-mix(in srgb, var(--pgn-color-sqa-ring-fill) 18%, transparent);
+    color: var(--pgn-color-sqa-ring-fill);
+
+    svg {
+        width: 17px;
+        height: 17px;
+    }
+}
+
+.sqa-enroll-notice-title {
+    color: var(--pgn-color-text-base);
+    font-size: 0.9375rem;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.sqa-enroll-notice .sqa-enroll-notice-text {
+    margin-top: 2px;
+    color: var(--pgn-color-text-primary);
+    font-size: 0.875rem;
+    line-height: 1.5;
+}
+
+.sqa-enroll-notice-error .sqa-enroll-notice-icon {
+    background: color-mix(in srgb, var(--pgn-color-danger-base) 14%, transparent);
+    color: var(--pgn-color-danger-base);
+}
+
+.sqa-enroll-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    &:empty {
+        display: none;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
